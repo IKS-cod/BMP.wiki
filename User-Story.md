@@ -21,5 +21,8 @@ __ID: US003__
 - Кеш всех запросов в системе можно сбросить, отправив POST-запрос по пути /management/clear-caches
 - Можно получить название и версию системы с помощью запроса /management/info
 
-|1    |2    |    
-|------------|
+|ID    |Ссылка на commit                                                                          |  Статус |  
+|------|:----------------------------------------------------------------------------------------:|---------|         
+|US001 |[Github](https://github.com/IKS-cod/BMP/commit/f13a4861bed935569f51ab09b0aa8c8f7cd9e037)  |Выполнено|      
+|US002 |[Github](https://github.com/IKS-cod/BMP/commit/7f628de1aee3f682465dcaa4d51e0aaf582be9b1)  |Выполнено|    
+|US003 |[Github](https://github.com/IKS-cod/BMP/commit/efdcace6f9240ffe77caa56298ea22f7bed6a7f7)  |Выполнено|
